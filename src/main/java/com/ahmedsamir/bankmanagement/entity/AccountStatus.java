@@ -1,4 +1,7 @@
 package com.ahmedsamir.bankmanagement.entity;
 
-public class AccountStatus {
+public enum AccountStatus {
+    ACTIVE,
+    BLOCKED,
+    CLOSED
 }
